@@ -125,7 +125,8 @@ def download_speed(url="https://speed.cloudflare.com/__down?bytes=25000000",
     try:
         start = time.perf_counter()
         total = 0
-        with urllib.request.urlopen(url, timeout=15) as r:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=15) as r:
             while time.perf_counter() - start < seconds:
                 chunk = r.read(65536)
                 if not chunk:
@@ -204,7 +205,7 @@ def scan_devices(my_ip):
     net = ipaddress.ip_network(my_ip + "/24", strict=False)
     with ThreadPoolExecutor(max_workers=64) as ex:
         list(ex.map(lambda ip: ping(str(ip), 1, 500), net.hosts()))
-    out = run(["arp", "-a"]) if OS != "Linux" else run(["ip", "neigh"]) + run(["arp", "-an"])
+    out = run(["arp", "-an"] if OS == "Darwin" else ["arp", "-a"]) if OS != "Linux" else run(["ip", "neigh"]) + run(["arp", "-an"])
     devices = {}
     for line in out.splitlines():
         ipm, macm = IP_RE.search(line), MAC_RE.search(line)
