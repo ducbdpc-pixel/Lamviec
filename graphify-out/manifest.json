@@ -1,0 +1,32 @@
+{
+  ".claude/settings.json": {
+    "mtime": 1798497801.1922429,
+    "seen": 1798498276.4375818,
+    "ast_hash": "5d5e99cfe22355c8244802f11a3ac879",
+    "semantic_hash": "5d5e99cfe22355c8244802f11a3ac879"
+  },
+  ".claude/CLAUDE.md": {
+    "mtime": 1798497780.8111258,
+    "seen": 1798498276.4375875,
+    "ast_hash": "9b31786b637be3c13978bec4c2330752",
+    "semantic_hash": "9b31786b637be3c13978bec4c2330752"
+  },
+  ".claude/skills/find-skills/SKILL.md": {
+    "mtime": 1798497770.4817467,
+    "seen": 1798498276.4375896,
+    "ast_hash": "62b297abdee9aea84c577ab2e04e1974",
+    "semantic_hash": "62b297abdee9aea84c577ab2e04e1974"
+  },
+  ".claude/skills/viet-tu-nhien/SKILL.md": {
+    "mtime": 1798497770.4817467,
+    "seen": 1798498276.437591,
+    "ast_hash": "b2be4216f4e6acd348d5000990cab613",
+    "semantic_hash": "b2be4216f4e6acd348d5000990cab613"
+  },
+  "CLAUDE.md": {
+    "mtime": 1798497780.809239,
+    "seen": 1798498276.4375923,
+    "ast_hash": "83002ea5db332b40a385c8bc35c52169",
+    "semantic_hash": "83002ea5db332b40a385c8bc35c52169"
+  }
+}
